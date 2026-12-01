@@ -66,4 +66,4 @@ Replace the official Windows-only Genesis software with an open tool that can co
 
 ## License
 
-_TBD_
+Licensed under GPL-3.0-or-later. See [LICENSE](LICENSE)

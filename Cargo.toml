@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "thor404-core",
+    "thor404-cli",
+    "thor404-gui",
+    "thor404-hid",
+]
